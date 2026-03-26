@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PublishUrlHistory>\\192.168.1.150\arenas1976\ARENASSOFT\RECURSOS\Actualizaciones - Calculos\|C:\Users\ARENAS-LAPTOP02\Desktop\09-02-2024 CalculosPrecios\|C:\Users\ARENAS-LAPTOP02\Desktop\16-10-2023 CalculosPrecios\|C:\Users\ARENAS-LAPTOP02\Desktop\07-07-2023 Calculos\</PublishUrlHistory>
+    <InstallUrlHistory />
+    <SupportUrlHistory />
+    <UpdateUrlHistory>\\192.168.1.150\arenas1976\ARENASSOFT\RECURSOS\Actualizaciones - Calculos\</UpdateUrlHistory>
+    <BootstrapperUrlHistory />
+    <ErrorReportUrlHistory />
+    <FallbackCulture>es-ES</FallbackCulture>
+    <VerifyUploadedFiles>false</VerifyUploadedFiles>
+  </PropertyGroup>
+  <PropertyGroup>
+    <EnableSecurityDebugging>false</EnableSecurityDebugging>
+  </PropertyGroup>
+</Project>

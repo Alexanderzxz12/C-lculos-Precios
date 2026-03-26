@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AHUAMAN-PC\\Desktop\\C\u00E1lculos Precios\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|C\u00E1lculosPrecios||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF634F2A-E04E-484D-97A8-C0F47BE4D2C9}|CalculosPrecios\\C\u00E1lculosPrecios.csproj|c:\\users\\ahuaman-pc\\desktop\\c\u00E1lculos precios\\calculosprecios\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|cc4014f5-b18d-439c-9352-f99d984cca85"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "C\u00E1lculosPrecios",
+              "DocumentMoniker": "C:\\Users\\AHUAMAN-PC\\Desktop\\C\u00E1lculos Precios\\CalculosPrecios\\C\u00E1lculosPrecios.csproj",
+              "RelativeDocumentMoniker": "CalculosPrecios\\C\u00E1lculosPrecios.csproj",
+              "ToolTip": "C:\\Users\\AHUAMAN-PC\\Desktop\\C\u00E1lculos Precios\\CalculosPrecios\\C\u00E1lculosPrecios.csproj*",
+              "RelativeToolTip": "CalculosPrecios\\C\u00E1lculosPrecios.csproj*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-19T15:30:25.048Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

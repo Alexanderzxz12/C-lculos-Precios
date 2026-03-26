@@ -1,0 +1,45 @@
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\bin\Debug\CalculosPrecios.exe.config
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\bin\Debug\CalculosPrecios.exe
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\bin\Debug\CalculosPrecios.pdb
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.Modulos.AlambreXMallaTejida.resources
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.Modulos.PantallaInicio.resources
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.Properties.Resources.resources
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.csproj.GenerateResource.cache
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.csproj.CoreCompileInputs.cache
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.exe
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.pdb
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.Modulos.Menu.resources
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.Modulos.LoginProcesos.resources
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.Modulos.MenuProcesos.resources
+C:\Users\jhoal\OneDrive\Escritorio\Proyecto Calculos\Proyecto\CalculosPrecios\CalculosPrecios\bin\Debug\CalculosPrecios.exe.config
+C:\Users\jhoal\OneDrive\Escritorio\Proyecto Calculos\Proyecto\CalculosPrecios\CalculosPrecios\bin\Debug\CalculosPrecios.exe
+C:\Users\jhoal\OneDrive\Escritorio\Proyecto Calculos\Proyecto\CalculosPrecios\CalculosPrecios\bin\Debug\CalculosPrecios.pdb
+C:\Users\jhoal\OneDrive\Escritorio\Proyecto Calculos\Proyecto\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.csproj.AssemblyReference.cache
+C:\Users\jhoal\OneDrive\Escritorio\Proyecto Calculos\Proyecto\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.Modulos.AlambreXMallaTejida.resources
+C:\Users\jhoal\OneDrive\Escritorio\Proyecto Calculos\Proyecto\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.Modulos.Menu.resources
+C:\Users\jhoal\OneDrive\Escritorio\Proyecto Calculos\Proyecto\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.Modulos.PantallaInicio.resources
+C:\Users\jhoal\OneDrive\Escritorio\Proyecto Calculos\Proyecto\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.Modulos.LoginProcesos.resources
+C:\Users\jhoal\OneDrive\Escritorio\Proyecto Calculos\Proyecto\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.Modulos.MenuProcesos.resources
+C:\Users\jhoal\OneDrive\Escritorio\Proyecto Calculos\Proyecto\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.Properties.Resources.resources
+C:\Users\jhoal\OneDrive\Escritorio\Proyecto Calculos\Proyecto\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.csproj.GenerateResource.cache
+C:\Users\jhoal\OneDrive\Escritorio\Proyecto Calculos\Proyecto\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.csproj.CoreCompileInputs.cache
+C:\Users\jhoal\OneDrive\Escritorio\Proyecto Calculos\Proyecto\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.exe
+C:\Users\jhoal\OneDrive\Escritorio\Proyecto Calculos\Proyecto\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.pdb
+C:\Users\jhoal\OneDrive\Escritorio\Proyecto Calculos\Proyecto\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.Modulos.Procesos.MallasAcero.resources
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.Modulos.Procesos.MallasAcero.resources
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.Modulos.Procesos.Mantenimientos.frmValorAdicional.resources
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.Modulos.Procesos.Mantenimientos.frmValorDensidadAcero.resources
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.Modulos.Procesos.Mantenimientos.frmValorPliegue.resources
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.Modulos.Procesos.Mantenimientos.frmValorCantidadProMerma.resources
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.Modulos.Procesos.Mantenimientos.frmValorDiametroAlambre.resources
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.Modulos.Procesos.Mantenimientos.frmValorCostoAdministrativoSuma.resources
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.Modulos.Procesos.Mantenimientos.frmValorCostoDiscoAceroSuma.resources
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.Modulos.Procesos.Mantenimientos.frmValorCostoHoraHombre.resources
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.Modulos.Procesos.Mantenimientos.frmValoreRangoFlPrecios.resources
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\bin\Debug\CalculosPrecios.exe.manifest
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\bin\Debug\CalculosPrecios.application
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.exe.manifest
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.application
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.csproj.AssemblyReference.cache
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.Modulos.Procesos.Mantenimientos.frmValorCostoDiscoAcero.resources
+C:\Users\ARENAS-LAPTOP02\Desktop\CalculosPrecios\CalculosPrecios\obj\Debug\CalculosPrecios.Modulos.Procesos.Mantenimientos.frmValorRatioDisco.resources

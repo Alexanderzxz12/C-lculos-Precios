@@ -1,0 +1,1103 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{CF634F2A-E04E-484D-97A8-C0F47BE4D2C9}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>CálculosPrecios</RootNamespace>
+    <AssemblyName>CálculosPrecios</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>\\192.168.1.150\arenas1976\ARENASSOFT\RECURSOS\Actualizaciones - Calculos\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Unc</InstallFrom>
+    <UpdateEnabled>true</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>true</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <UpdateUrl>\\192.168.1.150\arenas1976\ARENASSOFT\RECURSOS\Actualizaciones - Calculos\</UpdateUrl>
+    <PublisherName>Arenas SRL</PublisherName>
+    <MinimumRequiredVersion>1.0.0.124</MinimumRequiredVersion>
+    <ApplicationRevision>126</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <CreateDesktopShortcut>true</CreateDesktopShortcut>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>FAE219F3C834AF3FAEB71CD148EA7F5ECA65151F</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>CalculosPrecios_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>false</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>calculador.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <NoWin32Manifest>true</NoWin32Manifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Conexión\Conexion.cs" />
+    <Compile Include="Modulos\Comercial\MallasAceroComercial.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Comercial\MallasAceroComercial.Designer.cs">
+      <DependentUpon>MallasAceroComercial.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Comercial\MallasAceroConVarillaComercial.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Comercial\MallasAceroConVarillaComercial.Designer.cs">
+      <DependentUpon>MallasAceroConVarillaComercial.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Comercial\MallasAutoLimpiantesAreaLibreComercial.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Comercial\MallasAutoLimpiantesAreaLibreComercial.Designer.cs">
+      <DependentUpon>MallasAutoLimpiantesAreaLibreComercial.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Comercial\MallasHflexPliegueComercila.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Comercial\MallasHflexPliegueComercila.Designer.cs">
+      <DependentUpon>MallasHflexPliegueComercila.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Comercial\MallasHflexSinPliegueComercial.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Comercial\MallasHflexSinPliegueComercial.Designer.cs">
+      <DependentUpon>MallasHflexSinPliegueComercial.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Comercial\MallasSflexPliegue_CostoComercial.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Comercial\MallasSflexPliegue_CostoComercial.Designer.cs">
+      <DependentUpon>MallasSflexPliegue_CostoComercial.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Comercial\MallasSflexSinPliegue_CostoComercial.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Comercial\MallasSflexSinPliegue_CostoComercial.Designer.cs">
+      <DependentUpon>MallasSflexSinPliegue_CostoComercial.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Comercial\MallasVflexSinTraslapeComercial.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Comercial\MallasVflexSinTraslapeComercial.Designer.cs">
+      <DependentUpon>MallasVflexSinTraslapeComercial.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Comercial\MallasVflexTraslapeComercial.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Comercial\MallasVflexTraslapeComercial.Designer.cs">
+      <DependentUpon>MallasVflexTraslapeComercial.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Comercial\ModuloCeramicoFundido.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Comercial\ModuloCeramicoFundido.Designer.cs">
+      <DependentUpon>ModuloCeramicoFundido.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\AlambreXMallaTejida.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\AlambreXMallaTejida.Designer.cs">
+      <DependentUpon>AlambreXMallaTejida.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Inicio\LoginProcesos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Inicio\LoginProcesos.Designer.cs">
+      <DependentUpon>LoginProcesos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Inicio\Menu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Inicio\Menu.Designer.cs">
+      <DependentUpon>Menu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Comercial\MenuComercial.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Comercial\MenuComercial.Designer.cs">
+      <DependentUpon>MenuComercial.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MallasAcero.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MallasAcero.Designer.cs">
+      <DependentUpon>MallasAcero.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MallasAceroConVarilla.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MallasAceroConVarilla.Designer.cs">
+      <DependentUpon>MallasAceroConVarilla.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MallasAutoLimpiantesAreaLibre.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MallasAutoLimpiantesAreaLibre.Designer.cs">
+      <DependentUpon>MallasAutoLimpiantesAreaLibre.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MallaSflexSinPliegue_Costo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MallaSflexSinPliegue_Costo.Designer.cs">
+      <DependentUpon>MallaSflexSinPliegue_Costo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MallasHflexPliegue.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MallasHflexPliegue.Designer.cs">
+      <DependentUpon>MallasHflexPliegue.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MallasHflexSinPliegues.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MallasHflexSinPliegues.Designer.cs">
+      <DependentUpon>MallasHflexSinPliegues.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MallasSflexPliegue_Costos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MallasSflexPliegue_Costos.Designer.cs">
+      <DependentUpon>MallasSflexPliegue_Costos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MallasVflexSinTraslape.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MallasVflexSinTraslape.Designer.cs">
+      <DependentUpon>MallasVflexSinTraslape.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MallasVflexTraslape.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MallasVflexTraslape.Designer.cs">
+      <DependentUpon>MallasVflexTraslape.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\fmrValorFlNumeroQuiebre.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\fmrValorFlNumeroQuiebre.Designer.cs">
+      <DependentUpon>fmrValorFlNumeroQuiebre.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmDescripcionEspecifica.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmDescripcionEspecifica.Designer.cs">
+      <DependentUpon>frmDescripcionEspecifica.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmTablaCalculosDiametros.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmTablaCalculosDiametros.Designer.cs">
+      <DependentUpon>frmTablaCalculosDiametros.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmTablaCalculosDiametroSinPliegue.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmTablaCalculosDiametroSinPliegue.Designer.cs">
+      <DependentUpon>frmTablaCalculosDiametroSinPliegue.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCantidadChapas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCantidadChapas.Designer.cs">
+      <DependentUpon>frmValorCantidadChapas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCantidadDiscos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCantidadDiscos.Designer.cs">
+      <DependentUpon>frmValorCantidadDiscos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCostoCintillosBlanco.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCostoCintillosBlanco.Designer.cs">
+      <DependentUpon>frmValorCostoCintillosBlanco.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCostoDisco.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCostoDisco.Designer.cs">
+      <DependentUpon>frmValorCostoDisco.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCostoIndirectoFabricacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCostoIndirectoFabricacion.Designer.cs">
+      <DependentUpon>frmValorCostoIndirectoFabricacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCostoPoliuretano86.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCostoPoliuretano86.Designer.cs">
+      <DependentUpon>frmValorCostoPoliuretano86.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCostoPoliuretanoTraslape.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCostoPoliuretanoTraslape.Designer.cs">
+      <DependentUpon>frmValorCostoPoliuretanoTraslape.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCostoTuboDiametro38x7.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCostoTuboDiametro38x7.Designer.cs">
+      <DependentUpon>frmValorCostoTuboDiametro38x7.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCostoVarilla26etc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCostoVarilla26etc.Designer.cs">
+      <DependentUpon>frmValorCostoVarilla26etc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValoresCuerdasFundicionLimpieza.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValoresCuerdasFundicionLimpieza.Designer.cs">
+      <DependentUpon>frmValoresCuerdasFundicionLimpieza.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValoresDiametroAlambre.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValoresDiametroAlambre.Designer.cs">
+      <DependentUpon>frmValoresDiametroAlambre.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValoresPliegues.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValoresPliegues.Designer.cs">
+      <DependentUpon>frmValoresPliegues.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValoresRecursosDiametro.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValoresRecursosDiametro.Designer.cs">
+      <DependentUpon>frmValoresRecursosDiametro.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorPesoAlambre.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorPesoAlambre.Designer.cs">
+      <DependentUpon>frmValorPesoAlambre.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorPesoPoliuretano.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorPesoPoliuretano.Designer.cs">
+      <DependentUpon>frmValorPesoPoliuretano.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMallasAceroConVarillas\frmCostoPlancha.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMallasAceroConVarillas\frmCostoPlancha.Designer.cs">
+      <DependentUpon>frmCostoPlancha.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMallasAceroConVarillas\frmCostosIndirectos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMallasAceroConVarillas\frmCostosIndirectos.Designer.cs">
+      <DependentUpon>frmCostosIndirectos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMallasAceroConVarillas\frmCostoSoldadura.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMallasAceroConVarillas\frmCostoSoldadura.Designer.cs">
+      <DependentUpon>frmCostoSoldadura.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMallasAceroConVarillas\frmDensidadAcero.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMallasAceroConVarillas\frmDensidadAcero.Designer.cs">
+      <DependentUpon>frmDensidadAcero.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMallasAceroConVarillas\frmDiaVarilla.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMallasAceroConVarillas\frmDiaVarilla.Designer.cs">
+      <DependentUpon>frmDiaVarilla.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMallasAceroConVarillas\frmEspesorPlancha.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMallasAceroConVarillas\frmEspesorPlancha.Designer.cs">
+      <DependentUpon>frmEspesorPlancha.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMallasAceroConVarillas\frmLargoCola.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMallasAceroConVarillas\frmLargoCola.Designer.cs">
+      <DependentUpon>frmLargoCola.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmCalculoCostoMateriasPrimasDirecto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmCalculoCostoMateriasPrimasDirecto.Designer.cs">
+      <DependentUpon>frmCalculoCostoMateriasPrimasDirecto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmCalculoEstructuraMetalicas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmCalculoEstructuraMetalicas.Designer.cs">
+      <DependentUpon>frmCalculoEstructuraMetalicas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmDensidadAcero.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmDensidadAcero.Designer.cs">
+      <DependentUpon>frmDensidadAcero.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmDensidadPoliuretano.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmDensidadPoliuretano.Designer.cs">
+      <DependentUpon>frmDensidadPoliuretano.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmDiseñoModulo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmDiseñoModulo.Designer.cs">
+      <DependentUpon>frmDiseñoModulo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmEspesorCeramico.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmEspesorCeramico.Designer.cs">
+      <DependentUpon>frmEspesorCeramico.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmEspesorPlanchaA36.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmEspesorPlanchaA36.Designer.cs">
+      <DependentUpon>frmEspesorPlanchaA36.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmEspesorPlatina.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmEspesorPlatina.Designer.cs">
+      <DependentUpon>frmEspesorPlatina.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmManoObraDirecta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmManoObraDirecta.Designer.cs">
+      <DependentUpon>frmManoObraDirecta.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmPernos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmPernos.Designer.cs">
+      <DependentUpon>frmPernos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmRangoConversion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmRangoConversion.Designer.cs">
+      <DependentUpon>frmRangoConversion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmRangoPlatina.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmRangoPlatina.Designer.cs">
+      <DependentUpon>frmRangoPlatina.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmRendimientoPintura.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmRendimientoPintura.Designer.cs">
+      <DependentUpon>frmRendimientoPintura.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmTuerca.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmTuerca.Designer.cs">
+      <DependentUpon>frmTuerca.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmValoresCeramicos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmValoresCeramicos.Designer.cs">
+      <DependentUpon>frmValoresCeramicos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmValorNumeroCeramicos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmValorNumeroCeramicos.Designer.cs">
+      <DependentUpon>frmValorNumeroCeramicos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosSHflex\fmrDescripcionEspecifica.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosSHflex\fmrDescripcionEspecifica.Designer.cs">
+      <DependentUpon>fmrDescripcionEspecifica.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosSHflex\frmValorAberturas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosSHflex\frmValorAberturas.Designer.cs">
+      <DependentUpon>frmValorAberturas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosSHflex\frmValorAberturasS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosSHflex\frmValorAberturasS.Designer.cs">
+      <DependentUpon>frmValorAberturasS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosSHflex\frmValorCharDiscos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosSHflex\frmValorCharDiscos.Designer.cs">
+      <DependentUpon>frmValorCharDiscos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosSHflex\frmValorCostoCintillos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosSHflex\frmValorCostoCintillos.Designer.cs">
+      <DependentUpon>frmValorCostoCintillos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosSHflex\frmValorCostoDisco.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosSHflex\frmValorCostoDisco.Designer.cs">
+      <DependentUpon>frmValorCostoDisco.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosSHflex\frmValorCostoIndirecto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosSHflex\frmValorCostoIndirecto.Designer.cs">
+      <DependentUpon>frmValorCostoIndirecto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosSHflex\frmValorCostoPoliuretano.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosSHflex\frmValorCostoPoliuretano.Designer.cs">
+      <DependentUpon>frmValorCostoPoliuretano.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosSHflex\frmValorCostoPoliuretanoTraslape.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosSHflex\frmValorCostoPoliuretanoTraslape.Designer.cs">
+      <DependentUpon>frmValorCostoPoliuretanoTraslape.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosSHflex\frmValoresDiametroAlambre.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosSHflex\frmValoresDiametroAlambre.Designer.cs">
+      <DependentUpon>frmValoresDiametroAlambre.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosSHflex\frmValorPliegue.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosSHflex\frmValorPliegue.Designer.cs">
+      <DependentUpon>frmValorPliegue.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosVflex\frmAberturas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosVflex\frmAberturas.Designer.cs">
+      <DependentUpon>frmAberturas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosVflex\frmCostoDiscos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosVflex\frmCostoDiscos.Designer.cs">
+      <DependentUpon>frmCostoDiscos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosVflex\frmCostosIndirectos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosVflex\frmCostosIndirectos.Designer.cs">
+      <DependentUpon>frmCostosIndirectos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosVflex\frmCostosIndirectosSinTraslapes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosVflex\frmCostosIndirectosSinTraslapes.Designer.cs">
+      <DependentUpon>frmCostosIndirectosSinTraslapes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosVflex\frmCostoTraslape.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosVflex\frmCostoTraslape.Designer.cs">
+      <DependentUpon>frmCostoTraslape.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosVflex\frmCuerdasXTiempoHH.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosVflex\frmCuerdasXTiempoHH.Designer.cs">
+      <DependentUpon>frmCuerdasXTiempoHH.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosVflex\frmDescripcionEspecifica.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosVflex\frmDescripcionEspecifica.Designer.cs">
+      <DependentUpon>frmDescripcionEspecifica.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosVflex\frmDiametroAlambre.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosVflex\frmDiametroAlambre.Designer.cs">
+      <DependentUpon>frmDiametroAlambre.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosVflex\frmDiametroVarilla.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosVflex\frmDiametroVarilla.Designer.cs">
+      <DependentUpon>frmDiametroVarilla.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosVflex\frmDiscos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosVflex\frmDiscos.Designer.cs">
+      <DependentUpon>frmDiscos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosVflex\frmRecurosDiametroVarillas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosVflex\frmRecurosDiametroVarillas.Designer.cs">
+      <DependentUpon>frmRecurosDiametroVarillas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosVflex\frmValorChapas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MantenimientosVflex\frmValorChapas.Designer.cs">
+      <DependentUpon>frmValorChapas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmDescripcionEspecifica.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmDescripcionEspecifica.Designer.cs">
+      <DependentUpon>frmDescripcionEspecifica.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValorAreaCuerdas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValorAreaCuerdas.Designer.cs">
+      <DependentUpon>frmValorAreaCuerdas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValorCantidadPersonal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValorCantidadPersonal.Designer.cs">
+      <DependentUpon>frmValorCantidadPersonal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValorCostoDiscoAceroSuma.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValorCostoDiscoAceroSuma.Designer.cs">
+      <DependentUpon>frmValorCostoDiscoAceroSuma.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValorAdicional.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValorAdicional.Designer.cs">
+      <DependentUpon>frmValorAdicional.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValorCantidadProMerma.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValorCantidadProMerma.Designer.cs">
+      <DependentUpon>frmValorCantidadProMerma.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValorCostoAdministrativoSuma.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValorCostoAdministrativoSuma.Designer.cs">
+      <DependentUpon>frmValorCostoAdministrativoSuma.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValorCostoDiscoAcero.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValorCostoDiscoAcero.Designer.cs">
+      <DependentUpon>frmValorCostoDiscoAcero.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValorCostoHoraHombre.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValorCostoHoraHombre.Designer.cs">
+      <DependentUpon>frmValorCostoHoraHombre.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValorDensidadAcero.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValorDensidadAcero.Designer.cs">
+      <DependentUpon>frmValorDensidadAcero.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValorDiametroAlambre.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValorDiametroAlambre.Designer.cs">
+      <DependentUpon>frmValorDiametroAlambre.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValoreRangoFlPrecios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValoreRangoFlPrecios.Designer.cs">
+      <DependentUpon>frmValoreRangoFlPrecios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValoresCostoRecursos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValoresCostoRecursos.Designer.cs">
+      <DependentUpon>frmValoresCostoRecursos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValoresRecursosDiametro.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValoresRecursosDiametro.Designer.cs">
+      <DependentUpon>frmValoresRecursosDiametro.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValorPliegue.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValorPliegue.Designer.cs">
+      <DependentUpon>frmValorPliegue.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValorRatioDisco.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\Mantenimientos\frmValorRatioDisco.Designer.cs">
+      <DependentUpon>frmValorRatioDisco.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MenuProcesos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\MenuProcesos.Designer.cs">
+      <DependentUpon>MenuProcesos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Inicio\PantallaInicio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Inicio\PantallaInicio.Designer.cs">
+      <DependentUpon>PantallaInicio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\ModuloCeramicoFundido.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\ModuloCeramicoFundido.Designer.cs">
+      <DependentUpon>ModuloCeramicoFundido.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modulos\Procesos\ModuloCeramicoFundidoDetalles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos\Procesos\ModuloCeramicoFundidoDetalles.Designer.cs">
+      <DependentUpon>ModuloCeramicoFundidoDetalles.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Modulos\Comercial\MallasAceroComercial.resx">
+      <DependentUpon>MallasAceroComercial.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Comercial\MallasAceroConVarillaComercial.resx">
+      <DependentUpon>MallasAceroConVarillaComercial.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Comercial\MallasAutoLimpiantesAreaLibreComercial.resx">
+      <DependentUpon>MallasAutoLimpiantesAreaLibreComercial.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Comercial\MallasHflexPliegueComercila.resx">
+      <DependentUpon>MallasHflexPliegueComercila.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Comercial\MallasHflexSinPliegueComercial.resx">
+      <DependentUpon>MallasHflexSinPliegueComercial.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Comercial\MallasSflexPliegue_CostoComercial.resx">
+      <DependentUpon>MallasSflexPliegue_CostoComercial.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Comercial\MallasSflexSinPliegue_CostoComercial.resx">
+      <DependentUpon>MallasSflexSinPliegue_CostoComercial.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Comercial\MallasVflexSinTraslapeComercial.resx">
+      <DependentUpon>MallasVflexSinTraslapeComercial.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Comercial\MallasVflexTraslapeComercial.resx">
+      <DependentUpon>MallasVflexTraslapeComercial.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Comercial\MenuComercial.resx">
+      <DependentUpon>MenuComercial.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Comercial\ModuloCeramicoFundido.resx">
+      <DependentUpon>ModuloCeramicoFundido.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\AlambreXMallaTejida.resx">
+      <DependentUpon>AlambreXMallaTejida.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Inicio\Menu.resx">
+      <DependentUpon>Menu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Inicio\PantallaInicio.resx">
+      <DependentUpon>PantallaInicio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Inicio\LoginProcesos.resx">
+      <DependentUpon>LoginProcesos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MallasAcero.resx">
+      <DependentUpon>MallasAcero.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MallasAceroConVarilla.resx">
+      <DependentUpon>MallasAceroConVarilla.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MallasAutoLimpiantesAreaLibre.resx">
+      <DependentUpon>MallasAutoLimpiantesAreaLibre.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MallaSflexSinPliegue_Costo.resx">
+      <DependentUpon>MallaSflexSinPliegue_Costo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MallasHflexPliegue.resx">
+      <DependentUpon>MallasHflexPliegue.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MallasHflexSinPliegues.resx">
+      <DependentUpon>MallasHflexSinPliegues.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MallasSflexPliegue_Costos.resx">
+      <DependentUpon>MallasSflexPliegue_Costos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MallasVflexSinTraslape.resx">
+      <DependentUpon>MallasVflexSinTraslape.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MallasVflexTraslape.resx">
+      <DependentUpon>MallasVflexTraslape.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosHlexPliegues\fmrValorFlNumeroQuiebre.resx">
+      <DependentUpon>fmrValorFlNumeroQuiebre.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosHlexPliegues\frmDescripcionEspecifica.resx">
+      <DependentUpon>frmDescripcionEspecifica.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosHlexPliegues\frmTablaCalculosDiametros.resx">
+      <DependentUpon>frmTablaCalculosDiametros.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosHlexPliegues\frmTablaCalculosDiametroSinPliegue.resx">
+      <DependentUpon>frmTablaCalculosDiametroSinPliegue.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCantidadChapas.resx">
+      <DependentUpon>frmValorCantidadChapas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCantidadDiscos.resx">
+      <DependentUpon>frmValorCantidadDiscos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCostoCintillosBlanco.resx">
+      <DependentUpon>frmValorCostoCintillosBlanco.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCostoDisco.resx">
+      <DependentUpon>frmValorCostoDisco.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCostoIndirectoFabricacion.resx">
+      <DependentUpon>frmValorCostoIndirectoFabricacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCostoPoliuretano86.resx">
+      <DependentUpon>frmValorCostoPoliuretano86.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCostoPoliuretanoTraslape.resx">
+      <DependentUpon>frmValorCostoPoliuretanoTraslape.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCostoTuboDiametro38x7.resx">
+      <DependentUpon>frmValorCostoTuboDiametro38x7.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorCostoVarilla26etc.resx">
+      <DependentUpon>frmValorCostoVarilla26etc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValoresCuerdasFundicionLimpieza.resx">
+      <DependentUpon>frmValoresCuerdasFundicionLimpieza.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValoresDiametroAlambre.resx">
+      <DependentUpon>frmValoresDiametroAlambre.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValoresPliegues.resx">
+      <DependentUpon>frmValoresPliegues.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValoresRecursosDiametro.resx">
+      <DependentUpon>frmValoresRecursosDiametro.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorPesoAlambre.resx">
+      <DependentUpon>frmValorPesoAlambre.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosHlexPliegues\frmValorPesoPoliuretano.resx">
+      <DependentUpon>frmValorPesoPoliuretano.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosMallasAceroConVarillas\frmCostoPlancha.resx">
+      <DependentUpon>frmCostoPlancha.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosMallasAceroConVarillas\frmCostosIndirectos.resx">
+      <DependentUpon>frmCostosIndirectos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosMallasAceroConVarillas\frmCostoSoldadura.resx">
+      <DependentUpon>frmCostoSoldadura.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosMallasAceroConVarillas\frmDensidadAcero.resx">
+      <DependentUpon>frmDensidadAcero.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosMallasAceroConVarillas\frmDiaVarilla.resx">
+      <DependentUpon>frmDiaVarilla.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosMallasAceroConVarillas\frmEspesorPlancha.resx">
+      <DependentUpon>frmEspesorPlancha.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosMallasAceroConVarillas\frmLargoCola.resx">
+      <DependentUpon>frmLargoCola.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmCalculoCostoMateriasPrimasDirecto.resx">
+      <DependentUpon>frmCalculoCostoMateriasPrimasDirecto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmCalculoEstructuraMetalicas.resx">
+      <DependentUpon>frmCalculoEstructuraMetalicas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmDensidadAcero.resx">
+      <DependentUpon>frmDensidadAcero.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmDensidadPoliuretano.resx">
+      <DependentUpon>frmDensidadPoliuretano.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmDiseñoModulo.resx">
+      <DependentUpon>frmDiseñoModulo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmEspesorCeramico.resx">
+      <DependentUpon>frmEspesorCeramico.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmEspesorPlanchaA36.resx">
+      <DependentUpon>frmEspesorPlanchaA36.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmEspesorPlatina.resx">
+      <DependentUpon>frmEspesorPlatina.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmManoObraDirecta.resx">
+      <DependentUpon>frmManoObraDirecta.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmPernos.resx">
+      <DependentUpon>frmPernos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmRangoConversion.resx">
+      <DependentUpon>frmRangoConversion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmRangoPlatina.resx">
+      <DependentUpon>frmRangoPlatina.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmRendimientoPintura.resx">
+      <DependentUpon>frmRendimientoPintura.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmTuerca.resx">
+      <DependentUpon>frmTuerca.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmValoresCeramicos.resx">
+      <DependentUpon>frmValoresCeramicos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosMdouloCeramicoFundido\frmValorNumeroCeramicos.resx">
+      <DependentUpon>frmValorNumeroCeramicos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosSHflex\fmrDescripcionEspecifica.resx">
+      <DependentUpon>fmrDescripcionEspecifica.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosSHflex\frmValorAberturas.resx">
+      <DependentUpon>frmValorAberturas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosSHflex\frmValorAberturasS.resx">
+      <DependentUpon>frmValorAberturasS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosSHflex\frmValorCharDiscos.resx">
+      <DependentUpon>frmValorCharDiscos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosSHflex\frmValorCostoCintillos.resx">
+      <DependentUpon>frmValorCostoCintillos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosSHflex\frmValorCostoDisco.resx">
+      <DependentUpon>frmValorCostoDisco.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosSHflex\frmValorCostoIndirecto.resx">
+      <DependentUpon>frmValorCostoIndirecto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosSHflex\frmValorCostoPoliuretano.resx">
+      <DependentUpon>frmValorCostoPoliuretano.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosSHflex\frmValorCostoPoliuretanoTraslape.resx">
+      <DependentUpon>frmValorCostoPoliuretanoTraslape.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosSHflex\frmValoresDiametroAlambre.resx">
+      <DependentUpon>frmValoresDiametroAlambre.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosSHflex\frmValorPliegue.resx">
+      <DependentUpon>frmValorPliegue.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosVflex\frmAberturas.resx">
+      <DependentUpon>frmAberturas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosVflex\frmCostoDiscos.resx">
+      <DependentUpon>frmCostoDiscos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosVflex\frmCostosIndirectos.resx">
+      <DependentUpon>frmCostosIndirectos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosVflex\frmCostosIndirectosSinTraslapes.resx">
+      <DependentUpon>frmCostosIndirectosSinTraslapes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosVflex\frmCostoTraslape.resx">
+      <DependentUpon>frmCostoTraslape.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosVflex\frmCuerdasXTiempoHH.resx">
+      <DependentUpon>frmCuerdasXTiempoHH.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosVflex\frmDescripcionEspecifica.resx">
+      <DependentUpon>frmDescripcionEspecifica.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosVflex\frmDiametroAlambre.resx">
+      <DependentUpon>frmDiametroAlambre.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosVflex\frmDiametroVarilla.resx">
+      <DependentUpon>frmDiametroVarilla.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosVflex\frmDiscos.resx">
+      <DependentUpon>frmDiscos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosVflex\frmRecurosDiametroVarillas.resx">
+      <DependentUpon>frmRecurosDiametroVarillas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MantenimientosVflex\frmValorChapas.resx">
+      <DependentUpon>frmValorChapas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\Mantenimientos\frmDescripcionEspecifica.resx">
+      <DependentUpon>frmDescripcionEspecifica.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\Mantenimientos\frmValorAdicional.resx">
+      <DependentUpon>frmValorAdicional.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\Mantenimientos\frmValorAreaCuerdas.resx">
+      <DependentUpon>frmValorAreaCuerdas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\Mantenimientos\frmValorCantidadPersonal.resx">
+      <DependentUpon>frmValorCantidadPersonal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\Mantenimientos\frmValorCantidadProMerma.resx">
+      <DependentUpon>frmValorCantidadProMerma.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\Mantenimientos\frmValorCostoAdministrativoSuma.resx">
+      <DependentUpon>frmValorCostoAdministrativoSuma.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\Mantenimientos\frmValorCostoDiscoAcero.resx">
+      <DependentUpon>frmValorCostoDiscoAcero.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\Mantenimientos\frmValorCostoDiscoAceroSuma.resx">
+      <DependentUpon>frmValorCostoDiscoAceroSuma.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\Mantenimientos\frmValorCostoHoraHombre.resx">
+      <DependentUpon>frmValorCostoHoraHombre.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\Mantenimientos\frmValorDensidadAcero.resx">
+      <DependentUpon>frmValorDensidadAcero.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\Mantenimientos\frmValorDiametroAlambre.resx">
+      <DependentUpon>frmValorDiametroAlambre.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\Mantenimientos\frmValoreRangoFlPrecios.resx">
+      <DependentUpon>frmValoreRangoFlPrecios.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\Mantenimientos\frmValoresCostoRecursos.resx">
+      <DependentUpon>frmValoresCostoRecursos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\Mantenimientos\frmValoresRecursosDiametro.resx">
+      <DependentUpon>frmValoresRecursosDiametro.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\Mantenimientos\frmValorPliegue.resx">
+      <DependentUpon>frmValorPliegue.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\Mantenimientos\frmValorRatioDisco.resx">
+      <DependentUpon>frmValorRatioDisco.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\MenuProcesos.resx">
+      <DependentUpon>MenuProcesos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\ModuloCeramicoFundido.resx">
+      <DependentUpon>ModuloCeramicoFundido.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modulos\Procesos\ModuloCeramicoFundidoDetalles.resx">
+      <DependentUpon>ModuloCeramicoFundidoDetalles.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="CalculosPrecios_TemporaryKey.pfx" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.7.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.7.2 %28x86 y x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="calculador.ico" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
